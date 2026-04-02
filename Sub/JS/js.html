@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Assignment </title>
+</head>
+<body>
+    <h1 style="background-color: beige;"> You have reached the JS File in the JS Folder </h1>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three Column Layout</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .container {
+            display: flex;
+        }
+
+        .column {
+            flex: 1;
+            padding: 20px;
+            min-height: 300px;
+        }
+
+        .left {
+            background: #f4f4f4;
+        }
+
+        .middle {
+            background: #ddd;
+        }
+
+        .right {
+            background: #f4f4f4;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Three Column Website</h1>
+</header>
+
+<div class="container">
+    <div class="column left">
+        <h2>Left Column</h2>
+        <p>Sidebar content goes here.</p>
+    </div>
+
+    <div class="column middle">
+        <h2>Main Content</h2>
+        <p>This is the main section of the page.</p>
+    </div>
+
+    <div class="column right">
+        <h2>Right Column</h2>
+        <p>Extra content or ads here.</p>
+    </div>
+</div>
+
+<footer>
+    <p>Footer Section</p>
+</footer>
+
+</body>
+</html>
+</body>
+</html>

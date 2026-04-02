@@ -1,0 +1,82 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Samsung One', Arial, sans-serif; /* fallback included */
+    background-color: #f5f5f5; /* light gray */
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Headings */
+h1 {
+    font-family: 'Samsung One', Arial, sans-serif;
+    color: #1a873f; /* vibrant green */
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+h2, h3, h4 {
+    font-family: 'Samsung One', Arial, sans-serif;
+}
+
+h2 {
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+h3 {
+    color: #1a873f;
+    margin-bottom: 10px;
+}
+
+h4 {
+    color: #555;
+    margin-top: 10px;
+}
+
+/* Paragraphs */
+p {
+    margin-bottom: 15px;
+}
+
+/* Facts container */
+.fact {
+    background-color: #ffffff;
+    border-left: 6px solid #1a873f;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Image */
+img {
+    display: block;
+    max-width: 80%;
+    height: auto;
+    margin: 0 auto 30px auto;
+    border-radius: 15px;
+    border: 3px solid #1a873f;
+}
+
+/* Responsive */
+@media(max-width:768px) {
+    body {
+        padding: 15px;
+    }
+    h1 {
+        font-size: 2rem;
+    }
+    h3 {
+        font-size: 1.1rem;
+    }
+}

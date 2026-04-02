@@ -1,0 +1,11 @@
+<?xml version="1.0" encode="utf-8"?>
+<!--Shop Database-->
+<items> 
+<category id="beverages"> 
+<name>Bournvita 3Kg Tin </name> 
+<price>#3800</price> 
+<quantity>10 </quantity> 
+<amount> #38000 </amount> 
+</category> 
+
+</items> 

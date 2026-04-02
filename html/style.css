@@ -1,0 +1,49 @@
+/* General body styling */
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0 20px;
+}
+
+/* Header styling */
+header {
+    text-align: center;
+    padding: 30px 0;
+}
+
+header img {
+    max-width: 80%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* Section heading */
+section h1 {
+    text-align: center;
+    margin-top: 40px;
+    color: #2c3e50;
+}
+
+/* Facts styling */
+.fact {
+    background-color: #ffffff;
+    border-left: 5px solid black;
+    padding: 15px 20px;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    max-width: 800px;
+}
+
+.fact h3 {
+    margin-top: 0;
+    color: gray ;
+}
+
+.fact p {
+    margin-bottom: 0;
+}
